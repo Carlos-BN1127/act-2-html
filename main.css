@@ -1,0 +1,54 @@
+body {
+    background-image: url("fondo.png");
+}
+
+.cajah1 {
+ margin: 8px;
+ padding: 8px;
+ -style: solid;
+ border-width: 8px;
+ border-color: rgb(170, 255, 177);
+ border-left: 6px solid rgb(82, 58, 187);
+ background-color: rgb(170, 190, 255);
+ border-radius: 4px;
+ text-align: center;
+}
+.cajah2 {
+ margin: 8px;
+ padding: 8px;
+ -style: solid;
+ border-width: 8px;
+ border-color: rgb(170, 255, 177);
+ border-left: 6px solid rgb(82, 58, 187);
+ background-color: rgb(170, 190, 255);
+ border-radius: 4px;
+ text-align: center;
+}
+.cajah3 {
+ margin: 8px;
+ padding: 8px;
+ -style: solid;
+ border-width: 8px;
+ border-color: rgb(170, 255, 177);
+ border-left: 6px solid rgb(82, 58, 187);
+ background-color: rgb(170, 190, 255);
+ border-radius: 4px;
+ text-align: justify;
+}
+.cajah3r {
+ margin: 8px;
+ padding: 8px;
+ -style: solid;
+ border-width: 8px;
+ border-color: rgb(170, 255, 177);
+ border-left: 6px solid rgb(82, 58, 187);
+ background-color: rgb(170, 190, 255);
+ border-radius: 4px;
+ text-align: justify;
+}
+.contenedor {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 25px;
+}
